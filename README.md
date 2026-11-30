@@ -4,7 +4,8 @@ A webcam tracks my arm and hand, and a Hiwonder miniArm copies the motion in rea
 
 **Demo video:** https://youtube.com/shorts/yIga6fE6YiU
 
-![Recorded demonstration](ADD_YOUR_PLOT_IMAGE.png)
+![Recorded demonstration]<img width="1000" height="800" alt="arm_teleop_plot" src="https://github.com/user-attachments/assets/b7583cd6-0831-40fa-bf38-fea7fc5cf80c" />
+
 
 ## What it does
 
