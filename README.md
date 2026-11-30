@@ -2,7 +2,7 @@
 
 A webcam tracks my arm and hand, and a Hiwonder miniArm copies the motion in real time. Every session can be recorded as a timestamped dataset and replayed on the robot with the camera off.
 
-**Demo video:** [ADD YOUR VIDEO LINK HERE]
+**Demo video:** https://youtube.com/shorts/yIga6fE6YiU
 
 ![Recorded demonstration](ADD_YOUR_PLOT_IMAGE.png)
 
